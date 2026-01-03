@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dịch vụ nha khoa</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter', sans-serif;
+}
+
+body{
+    background:#f7f8fc;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h1{
+    color:#1e73ff;
+    font-size:48px;
+    font-weight:700;
+}
+
+.title p{
+    margin-top:10px;
+    font-size:22px;
+    color:#333;
+}
+
+.services{
+    margin-top:40px;
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+
+.services a{
+    width:max-content;
+    font-size:26px;
+    color:#111;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.services a.strike{
+    text-decoration:line-through;
+    color:#333;
+}
+
+.services a.bold{
+    font-weight:700;
+}
+
+@media(max-width:600px){
+    .title h1{font-size:34px;}
+    .title p{font-size:18px;}
+    .services a{font-size:20px;}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <div class="title">
+        <h1>Dịch Vụ</h1>
+        <p>Khám và tư vấn răng miệng tổng quát</p>
+    </div>
+
+    <div class="services">
+        <a href="#" class="strike">Trồng răng Implant</a>
+        <a href="#" class="bold">Niềng răng thẩm mỹ</a>
+        <a href="#">Tẩy trắng răng</a>
+        <a href="#">Điều trị viêm lợi, chảy máu chân răng</a>
+    </div>
+
+</div>
+</body>
+</html>

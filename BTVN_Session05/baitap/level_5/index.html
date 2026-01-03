@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ý Kiến Phản Hồi</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+.feedback{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    align-items:flex-start;
+    justify-content:center;
+    padding-top:40px;
+}
+
+.box{
+    text-align:center;
+}
+
+.box h1{
+    color:#1e73ff;
+    font-size:40px;
+    margin-bottom:25px;
+}
+
+label{
+    display:block;
+    font-size:22px;
+    margin:15px 0 8px;
+}
+
+input, textarea{
+    width:380px;
+    padding:12px;
+    border:2px solid #1e73ff;
+    font-size:18px;
+    outline:none;
+}
+
+textarea{
+    resize:none;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 18px;
+    background:#00aaff;
+    color:#fff;
+    font-size:18px;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0088cc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="feedback">
+    <div class="box">
+        <h1>Ý Kiến Phản Hồi tới Nha Sỹ</h1>
+
+        <label>Họ và tên:</label>
+        <input type="text" placeholder="Nhập họ và tên">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Nhập email của bạn">
+
+        <label>Phản hồi của bạn:</label>
+        <textarea rows="6" placeholder="Nhập ý kiến của bạn..."></textarea>
+
+        <button>Gửi ý kiến</button>
+    </div>
+</div>
+
+</body>
+</html>
